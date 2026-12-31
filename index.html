@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+
+<!-- Optional theme -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap-theme.min.css">
+
+<!-- Latest compiled and minified JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+
+<!DOCTYPE html>
+<!--[if IE 8]>
+<html lang="en" class="ie8"> <![endif]-->
+<!--[if IE 9]>
+<html lang="en" class="ie9"> <![endif]-->
+<!--[if !IE]><!-->
+<html lang="en"> <!--<![endif]-->
+<head>
+  <title>1Heart</title>
+  <!-- Meta -->
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="author" content="The Truth Beyond - Piotr Siatkowski">
+  <link rel="shortcut icon" href="GameIcon16.png">
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
+
+  <!-- Additional fonts -->
+  <link href='http://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic' rel='stylesheet' type='text/css'>
+  <link href='http://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="scripts/plugins/bootstrap/css/bootstrap.min.css">
+
+  <!-- Plugins CSS -->
+  <link rel="stylesheet" href="scripts/plugins/font-awesome/css/font-awesome.css">
+  <link rel="stylesheet" href="scripts/plugins/prism/prism.css">
+
+  <!-- Theme CSS -->
+  <link id="theme-style" rel="stylesheet" href="scripts/css/styles.css">
+
+  <link rel="stylesheet" href="http://blueimp.github.io/Gallery/css/blueimp-gallery.min.css">
+  <link rel="stylesheet" href="scripts/css/bootstrap-image-gallery.min.css">
+
+  <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!--[if lt IE 9]>
+  <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+  <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+  <![endif]-->
+</head>
+
+<body data-spy="scroll">
+
+<div id="fb-root"></div>
+<script>(function (d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s);
+    js.id = id;
+    js.src = 'https://connect.facebook.net/pl_PL/sdk.js#xfbml=1&version=v2.11';
+    fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+<!-- ******HEADER****** -->
+<header id="header" class="header">
+  <div class="">
+    <h1 class="logo pull-left">
+      <a class="scrollto" href="#promo">
+        <span class="logo-title">1Heart</span>
+      </a>
+    </h1><!--//logo-->
+    <nav id="main-nav" class="main-nav navbar-right" role="navigation">
+      <div class="navbar-header">
+        <button class="navbar-toggle" type="button" data-toggle="collapse" data-target="#navbar-collapse">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button><!--//nav-toggle-->
+      </div><!--//navbar-header-->
+      <div class="navbar-collapse collapse" id="navbar-collapse">
+        <ul class="nav navbar-nav">
+          <li class="active nav-item sr-only"><a class="scrollto" href="#promo">Home</a></li>
+          <li class="nav-item"><a class="scrollto" href="#gallery">Gallery</a></li>
+          <li class="nav-item last"><a class="scrollto" href="#contact">Contact</a></li>
+        </ul><!--//nav-->
+      </div><!--//navabr-collapse-->
+    </nav><!--//main-nav-->
+  </div>
+</header><!--//header-->
+
+<!-- ******PROMO****** -->
+<section id="promo" class="promo section offset-header">
+  <div class="container text-center">
+    <img class="img-responsive" src="1Heart.png" alt="" style="margin: auto">
+    <p class="intro">Do you like fear? Do you miss good old-school games? If yes, 1Heart is a perfect game for you to
+      try and have a go with!</p>
+    <div class="btns">
+      <div class="btn btn-cta-primary steam">
+        <a href="https://store.steampowered.com/app/270190?l=polish" target="_blank">
+          <img class="bot" src="SteamUp.png"/>
+          <img class="top" src="Steam.png"/>
+        </a>
+      </div>
+      <div class="btn btn-cta-primary google">
+        <a href="https://play.google.com/store/apps/details?id=com.thetruthbeyond.oneheart" target="_blank">
+          <img class="bot" src="GooglePlayUp.png">
+          <img class="top" src="GooglePlay.png">
+        </a>
+      </div>
+    </div>
+    <ul class="meta list-inline">
+      <li>Created by: Piotr Siatkowski & Paweł Słabiak</li>
+    </ul><!--//meta-->
+  </div><!--//container-->
+  <div class="social-media">
+    <div class="social-media-inner text-center">
+      <ul class="list-inline">
+        <div class="fb-like" data-href="https://www.facebook.com/ChickenInTheCorn/" data-colorscheme="dark"
+             data-layout="standard" data-action="like" data-size="small" data-show-faces="true" data-share="true"></div>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ******GALLERY****** -->
+<!-- The Bootstrap Image Gallery lightbox, should be a child element of the document body -->
+<div id="blueimp-gallery" class="blueimp-gallery">
+  <!-- The container for the modal slides -->
+  <div class="slides"></div>
+  <!-- Controls for the borderless lightbox -->
+  <h3 class="title"></h3>
+  <a class="prev">‹</a>
+  <a class="next">›</a>
+  <a class="close">×</a>
+  <a class="play-pause"></a>
+  <ol class="indicator"></ol>
+  <!-- The modal dialog, which will be used to wrap the lightbox content -->
+  <div class="modal fade">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" aria-hidden="true">&times;</button>
+          <h4 class="modal-title"></h4>
+        </div>
+        <div class="modal-body next"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default pull-left prev grey"><i
+            class="glyphicon glyphicon-chevron-left"></i>Previous
+          </button>
+          <button type="button" class="btn btn-primary next">Next<i class="glyphicon glyphicon-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="gallery" class="gallery section">
+  <div class="col-lg-3 col-md-4 col-xs-6 thumb" style="display: block;float: none;margin: 0 auto;">
+    <a class="thumbnail" href="gallery/1Heart.jpg" title="Poster" data-gallery>
+      <img class="img-responsive" src="gallery/1Heart.jpg" alt="">
+    </a>
+  </div>
+
+  <div class="container">
+
+    <div class="row">
+
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot1.jpg" title="Examine gloomy location" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot1.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot2.jpg" title="Collect and combine items" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot2.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot3.jpg" title="Solve puzzles to go further" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot3.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot4.jpg" title="Learn the story as you advance" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot4.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot5.jpg" title="Hidden objects and easter eggs" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot5.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot6.jpg" title="Use hints if you are stuck" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot6.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot7.jpg" title="Unlock unique achievements" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot7.jpg" alt="">
+        </a>
+      </div>
+      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
+        <a class="thumbnail" href="gallery/Screenshot8.jpg" title="Zoom in on important items" data-gallery>
+          <img class="img-responsive" src="gallery/Screenshot8.jpg" alt="">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ******CONTACT****** -->
+<section id="contact" class="contact section has-pattern">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="author-message">
+        <div class="profile">
+          <img class="img-responsive" src="profile.png" alt=""/>
+        </div>
+        <div class="speech-bubble">
+          <h3 class="sub-title">Hi players and all point-and-click enthusiasts!</h3>
+          <p>Check out our game on your own! Now it is available on mobiles 😃</a>
+          <div class="source">
+            <span class="name"><a href="http://thetruthbeyond.com" target="_blank">Piotr Siatkowski</a></span>
+            <br/>
+            <span class="title">1Heart chicken programmer</span>
+          </div>
+        </div>
+      </div>
+      <div class="clearfix"></div>
+      <div class="info text-center">
+        <ul class="social-icons list-inline">
+          <li><a href="https://www.facebook.com/ChickenInTheCorn" target="_blank"><i class="fa fa-facebook"></i></a>
+          </li>
+          <li class="last"><a href="mailto: chickeninthecorn.1heart@gmail.com"><i class="fa fa-envelope"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ******FOOTER****** -->
+<footer class="footer">
+  <div class="container text-center">
+    <small class="copyright"><font color="red"><b>1Heart</b></font> created by Piotr Siatkowski & Paweł Słabiak. Website
+      designed with <i class="fa fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank">Xiaoying
+        Riley</a> for developers and customized by Piotr Siatkowski. Title font designed by <a href="www.blambot.com">Nate
+        Piekos</a></small>
+    .
+  </div>
+</footer>
+
+<!-- Javascript -->
+<script type="text/javascript" src="scripts/plugins/jquery-1.11.1.min.js"></script>
+<script type="text/javascript" src="scripts/plugins/jquery-migrate-1.2.1.min.js"></script>
+<script type="text/javascript" src="scripts/plugins/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="scripts/plugins/bootstrap/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="scripts/plugins/jquery-scrollTo/jquery.scrollTo.min.js"></script>
+<script type="text/javascript" src="scripts/plugins/prism/prism.js"></script>
+<script type="text/javascript" src="scripts/js/main.js"></script>
+
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="http://blueimp.github.io/Gallery/js/jquery.blueimp-gallery.min.js"></script>
+<script src="scripts/js/bootstrap-image-gallery.min.js"></script>
+</body>
+</html>
