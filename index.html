@@ -1,232 +1,139 @@
 <!DOCTYPE html>
-<!--[if IE 8]>
-<html lang="en" class="ie8"> <![endif]-->
-<!--[if IE 9]>
-<html lang="en" class="ie9"> <![endif]-->
-<!--[if !IE]><!-->
-<html lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-  <title>1Heart</title>
-  <!-- Meta -->
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1Heart</title>
+  <meta name="description" content="1Heart, a point-and-click horror adventure by Piotr Siatkowski and Paweł Słabiak.">
   <meta name="author" content="The Truth Beyond - Piotr Siatkowski">
+  <meta name="theme-color" content="#0d0d0e">
   <link rel="shortcut icon" href="GameIcon16.png">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic&amp;subset=latin-ext" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&amp;subset=latin-ext" rel="stylesheet">
-
-  <!-- Libraries -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap-theme.min.css">
+  <link rel="preload" href="assets/fonts/alegreya-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <link rel="stylesheet" href="https://blueimp.github.io/Gallery/css/blueimp-gallery.min.css">
-
-  <!-- Theme CSS -->
-  <link rel="stylesheet" href="scripts/css/bootstrap-image-gallery.min.css">
-  <link id="theme-style" rel="stylesheet" href="scripts/css/styles.css">
-
-  <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-  <!--[if lt IE 9]>
-  <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-  <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-  <![endif]-->
+  <link rel="stylesheet" href="scripts/css/styles.css">
 </head>
+<body>
 
-<body data-spy="scroll">
-
-<!-- ******HEADER****** -->
-<header id="header" class="header">
-  <div class="">
-    <h1 class="logo pull-left">
-      <a class="scrollto" href="#promo">
-        <span class="logo-title">1Heart</span>
-      </a>
-    </h1><!--//logo-->
-    <nav id="main-nav" class="main-nav navbar-right" role="navigation">
-      <div class="navbar-header">
-        <button class="navbar-toggle" type="button" data-toggle="collapse" data-target="#navbar-collapse">
-          <span class="sr-only">Toggle navigation</span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-        </button><!--//nav-toggle-->
-      </div><!--//navbar-header-->
-      <div class="navbar-collapse collapse" id="navbar-collapse">
-        <ul class="nav navbar-nav">
-          <li class="active nav-item sr-only"><a class="scrollto" href="#promo">Home</a></li>
-          <li class="nav-item"><a class="scrollto" href="#gallery">Gallery</a></li>
-          <li class="nav-item last"><a class="scrollto" href="#contact">Contact</a></li>
-        </ul><!--//nav-->
-      </div><!--//navabr-collapse-->
-    </nav><!--//main-nav-->
+<header class="hero" id="top">
+  <div class="drawing">
+    <img src="gallery/Screenshot4.jpg" width="1776" height="1080" alt="A girl stands on a broken wooden bridge, facing a pale figure across the water">
   </div>
-</header><!--//header-->
+  <div class="page-notes">
+    <h1><img src="1Heart.png" alt="1Heart"></h1>
+    <p class="intro">Do you like fear? Do you miss good old-school games? If yes, 1Heart is a perfect game for you to try and have a go with!</p>
+    <p class="credit hand">Created by<br><span>Piotr Siatkowski</span><br><span>&amp; Paweł Słabiak</span></p>
+    <ul class="stores">
+      <li><a href="https://store.steampowered.com/app/270190?l=polish" target="_blank" rel="noopener"><i class="fa fa-steam" aria-hidden="true"></i> Steam</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.thetruthbeyond.oneheart" target="_blank" rel="noopener"><i class="fa fa-android" aria-hidden="true"></i> Google Play</a></li>
+    </ul>
+    <nav aria-label="Page">
+      <a class="hand" href="#sketches">sketches</a>
+      <a class="hand" href="#us">us</a>
+    </nav>
+  </div>
+  <a class="taped" href="#sketches">
+    <span class="photo"><img src="gallery/Screenshot8.jpg" width="1776" height="1080" alt=""></span>
+    <span class="hand">turn the page</span>
+  </a>
+</header>
 
-<!-- ******PROMO****** -->
-<section id="promo" class="promo section offset-header">
-  <div class="container text-center">
-    <img class="img-responsive" src="1Heart.png" alt="" style="margin: auto">
-    <p class="intro">Do you like fear? Do you miss good old-school games? If yes, 1Heart is a perfect game for you to
-      try and have a go with!</p>
-    <div class="btns">
-      <div class="btn btn-cta-primary steam">
-        <a href="https://store.steampowered.com/app/270190?l=polish" target="_blank">
-          <img class="bot" src="SteamUp.png"/>
-          <img class="top" src="Steam.png"/>
+<main>
+  <section class="sketches" id="sketches" aria-labelledby="sketches-title">
+    <h2 class="hand" id="sketches-title">sketches</h2>
+    <ul class="prints">
+      <li class="print noted cut-top">
+        <a href="gallery/Screenshot1.jpg" data-caption="Examine gloomy locations">
+          <span class="photo"><img src="gallery/Screenshot1.jpg" width="1776" height="1080" loading="lazy" alt="Examine gloomy locations"><svg class="ring ring-stove" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M52 5C22 3 4 24 5 52c1 30 24 44 50 43 27-1 41-22 40-48C94 21 76 6 40 9"/></svg></span>
+          <span class="hand">Examine gloomy locations</span>
         </a>
-      </div>
-      <div class="btn btn-cta-primary google">
-        <a href="https://play.google.com/store/apps/details?id=com.thetruthbeyond.oneheart" target="_blank">
-          <img class="bot" src="GooglePlayUp.png">
-          <img class="top" src="GooglePlay.png">
+      </li>
+      <li class="print cut-bottom">
+        <a href="gallery/Screenshot2.jpg" data-caption="Collect and combine items">
+          <span class="photo"><img src="gallery/Screenshot2.jpg" width="1776" height="1080" loading="lazy" alt="Collect and combine items"></span>
+          <span class="hand">Collect and combine items</span>
         </a>
-      </div>
+      </li>
+      <li class="print noted cut-top">
+        <a href="gallery/Screenshot3.jpg" data-caption="Solve puzzles to go further">
+          <span class="photo"><img src="gallery/Screenshot3.jpg" width="1776" height="1080" loading="lazy" alt="Solve puzzles to go further"><svg class="ring ring-gap" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M60 8C28 2 6 20 8 50c2 28 26 46 52 42 24-4 36-26 32-50C88 18 68 10 46 12"/></svg></span>
+          <span class="hand">Solve puzzles to go further</span>
+        </a>
+      </li>
+      <li class="print cut-bottom">
+        <a href="gallery/Screenshot4.jpg" data-caption="Learn the story as you advance">
+          <span class="photo"><img src="gallery/Screenshot4.jpg" width="1776" height="1080" loading="lazy" alt="Learn the story as you advance"></span>
+          <span class="hand">Learn the story as you advance</span>
+        </a>
+      </li>
+      <li class="print cut-top">
+        <a href="gallery/Screenshot5.jpg" data-caption="Hidden objects and easter eggs">
+          <span class="photo"><img src="gallery/Screenshot5.jpg" width="1776" height="1080" loading="lazy" alt="Hidden objects and easter eggs"></span>
+          <span class="hand">Hidden objects and easter eggs</span>
+        </a>
+      </li>
+      <li class="print noted cut-bottom">
+        <a href="gallery/Screenshot6.jpg" data-caption="Use hints if you are stuck">
+          <span class="photo"><img src="gallery/Screenshot6.jpg" width="1776" height="1080" loading="lazy" alt="Use hints if you are stuck"><svg class="ring ring-hint" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M30 10C8 20 0 46 12 66c14 24 70 32 82-4C104 28 72 2 22 16"/></svg></span>
+          <span class="hand">Use hints if you are stuck</span>
+        </a>
+      </li>
+      <li class="print cut-top">
+        <a href="gallery/Screenshot7.jpg" data-caption="Unlock unique achievements">
+          <span class="photo"><img src="gallery/Screenshot7.jpg" width="1776" height="1080" loading="lazy" alt="Unlock unique achievements"></span>
+          <span class="hand">Unlock unique achievements</span>
+        </a>
+      </li>
+      <li class="print cut-bottom">
+        <a href="gallery/Screenshot8.jpg" data-caption="Zoom in on important items">
+          <span class="photo"><img src="gallery/Screenshot8.jpg" width="1776" height="1080" loading="lazy" alt="Zoom in on important items"></span>
+          <span class="hand">Zoom in on important items</span>
+        </a>
+      </li>
+      <li class="print poster">
+        <a href="gallery/1Heart.jpg" data-caption="The poster">
+          <span class="photo"><img src="gallery/1Heart.jpg" width="705" height="344" loading="lazy" alt="The poster"></span>
+          <span class="hand">The poster</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="us" id="us" aria-labelledby="us-title">
+    <div class="us-inner">
+      <h2 class="hand" id="us-title">us</h2>
+      <img class="mark" src="profile.png" width="100" height="100" alt="Chicken in the Corn">
+      <p class="makers hand">Piotr Siatkowski<br>&amp; Paweł Słabiak</p>
+      <h3>Hi players and all point-and-click enthusiasts!</h3>
+      <p>Check out our game on your own! Now it is available on mobiles 😃</p>
+      <p class="signature"><a href="https://piotrsiatkowski.github.io" target="_blank" rel="noopener">Piotr Siatkowski</a><br>1Heart chicken programmer</p>
+      <ul class="stores">
+      <li><a href="https://store.steampowered.com/app/270190?l=polish" target="_blank" rel="noopener"><i class="fa fa-steam" aria-hidden="true"></i> Steam</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.thetruthbeyond.oneheart" target="_blank" rel="noopener"><i class="fa fa-android" aria-hidden="true"></i> Google Play</a></li>
+    </ul>
+      <ul class="contact">
+        <li><a href="https://www.facebook.com/ChickenInTheCorn" target="_blank" rel="noopener"><i class="fa fa-facebook" aria-hidden="true"></i> Facebook</a></li>
+        <li><a href="mailto:chickeninthecorn.1heart@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i> Email us</a></li>
+      </ul>
     </div>
-    <ul class="meta list-inline">
-      <li>Created by: Piotr Siatkowski & Paweł Słabiak</li>
-    </ul><!--//meta-->
-  </div><!--//container-->
-</section>
+  </section>
+</main>
 
-<!-- ******GALLERY****** -->
-<!-- The Bootstrap Image Gallery lightbox, should be a child element of the document body -->
-<div id="blueimp-gallery" class="blueimp-gallery">
-  <!-- The container for the modal slides -->
-  <div class="slides"></div>
-  <!-- Controls for the borderless lightbox -->
-  <h3 class="title"></h3>
-  <a class="prev">‹</a>
-  <a class="next">›</a>
-  <a class="close">×</a>
-  <a class="play-pause"></a>
-  <ol class="indicator"></ol>
-  <!-- The modal dialog, which will be used to wrap the lightbox content -->
-  <div class="modal fade">
-    <div class="modal-dialog">
-      <div class="modal-content">
-        <div class="modal-header">
-          <button type="button" class="close" aria-hidden="true">&times;</button>
-          <h4 class="modal-title"></h4>
-        </div>
-        <div class="modal-body next"></div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-default pull-left prev grey"><i
-            class="glyphicon glyphicon-chevron-left"></i>Previous
-          </button>
-          <button type="button" class="btn btn-primary next">Next<i class="glyphicon glyphicon-chevron-right"></i>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<section id="gallery" class="gallery section">
-  <div class="col-lg-3 col-md-4 col-xs-6 thumb" style="display: block;float: none;margin: 0 auto;">
-    <a class="thumbnail" href="gallery/1Heart.jpg" title="Poster" data-gallery>
-      <img class="img-responsive" src="gallery/1Heart.jpg" alt="">
-    </a>
-  </div>
-
-  <div class="container">
-
-    <div class="row">
-
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot1.jpg" title="Examine gloomy location" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot1.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot2.jpg" title="Collect and combine items" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot2.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot3.jpg" title="Solve puzzles to go further" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot3.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot4.jpg" title="Learn the story as you advance" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot4.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot5.jpg" title="Hidden objects and easter eggs" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot5.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot6.jpg" title="Use hints if you are stuck" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot6.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot7.jpg" title="Unlock unique achievements" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot7.jpg" alt="">
-        </a>
-      </div>
-      <div class="col-lg-3 col-md-4 col-xs-6 thumb">
-        <a class="thumbnail" href="gallery/Screenshot8.jpg" title="Zoom in on important items" data-gallery>
-          <img class="img-responsive" src="gallery/Screenshot8.jpg" alt="">
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ******CONTACT****** -->
-<section id="contact" class="contact section has-pattern">
-  <div class="container">
-    <div class="contact-inner">
-      <div class="author-message">
-        <div class="profile">
-          <img class="img-responsive" src="profile.png" alt=""/>
-        </div>
-        <div class="speech-bubble">
-          <h3 class="sub-title">Hi players and all point-and-click enthusiasts!</h3>
-          <p>Check out our game on your own! Now it is available on mobiles 😃</p>
-          <div class="source">
-            <span class="name"><a href="http://thetruthbeyond.com" target="_blank">Piotr Siatkowski</a></span>
-            <br/>
-            <span class="title">1Heart chicken programmer</span>
-          </div>
-        </div>
-      </div>
-      <div class="clearfix"></div>
-      <div class="info text-center">
-        <ul class="social-icons list-inline">
-          <li><a href="https://www.facebook.com/ChickenInTheCorn" target="_blank"><i class="fa fa-facebook"></i></a>
-          </li>
-          <li class="last"><a href="mailto:chickeninthecorn.1heart@gmail.com"><i class="fa fa-envelope"></i></a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ******FOOTER****** -->
-<footer class="footer">
-  <div class="container text-center">
-    <small class="copyright"><font color="red"><b>1Heart</b></font> created by Piotr Siatkowski & Paweł Słabiak. Website
-      designed with <i class="fa fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank">Xiaoying
-        Riley</a> for developers and customized by Piotr Siatkowski. Title font designed by <a href="https://www.blambot.com">Nate
-        Piekos</a></small>
-  </div>
+<footer>
+  <p><strong>1Heart</strong> created by Piotr Siatkowski &amp; Paweł Słabiak. Website by Piotr Siatkowski. Title font designed by <a href="https://www.blambot.com" target="_blank" rel="noopener">Nate Piekos</a>.</p>
 </footer>
 
-<!-- Javascript -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-scrollTo/2.1.3/jquery.scrollTo.min.js"></script>
-<script src="https://blueimp.github.io/Gallery/js/jquery.blueimp-gallery.min.js"></script>
-<script src="scripts/js/bootstrap-image-gallery.min.js"></script>
+<dialog class="viewer" aria-labelledby="viewer-caption">
+  <figure>
+    <img src="data:," alt="">
+    <figcaption class="hand" id="viewer-caption"></figcaption>
+  </figure>
+  <div class="viewer-controls">
+    <button type="button" data-step="-1"><i class="fa fa-chevron-left" aria-hidden="true"></i> Previous</button>
+    <button type="button" data-close>Close</button>
+    <button type="button" data-step="1">Next <i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+  </div>
+</dialog>
+
 <script src="scripts/js/main.js"></script>
 </body>
 </html>

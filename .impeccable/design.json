@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T00:00:00Z",
+  "title": "Design System: 1Heart",
+  "extensions": {
+    "colorMeta": {
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "canonical": "#0d0d0e",
+        "tonalRamp": [
+          "oklch(15% 0.003 285)",
+          "oklch(25% 0.004 285)",
+          "oklch(36% 0.004 285)",
+          "oklch(48% 0.004 285)",
+          "oklch(60% 0.004 285)",
+          "oklch(72% 0.003 285)",
+          "oklch(84% 0.002 285)",
+          "oklch(95% 0.001 285)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "#e8e8e6",
+        "tonalRamp": [
+          "oklch(15% 0.003 107)",
+          "oklch(27% 0.004 107)",
+          "oklch(39% 0.004 107)",
+          "oklch(51% 0.004 107)",
+          "oklch(63% 0.004 107)",
+          "oklch(75% 0.004 107)",
+          "oklch(86% 0.003 107)",
+          "oklch(95% 0.002 107)"
+        ]
+      },
+      "chalk-dim": {
+        "role": "neutral",
+        "displayName": "Dim Chalk",
+        "canonical": "#bdbdb9",
+        "tonalRamp": [
+          "oklch(15% 0.004 107)",
+          "oklch(27% 0.005 107)",
+          "oklch(39% 0.006 107)",
+          "oklch(51% 0.006 107)",
+          "oklch(63% 0.006 107)",
+          "oklch(75% 0.006 107)",
+          "oklch(86% 0.004 107)",
+          "oklch(95% 0.002 107)"
+        ]
+      },
+      "blood": {
+        "role": "primary",
+        "displayName": "Blood",
+        "canonical": "#ff3b30",
+        "tonalRamp": [
+          "oklch(15% 0.06 28)",
+          "oklch(27% 0.11 28)",
+          "oklch(39% 0.16 28)",
+          "oklch(52% 0.21 28)",
+          "oklch(65% 0.23 28)",
+          "oklch(75% 0.16 28)",
+          "oklch(85% 0.08 28)",
+          "oklch(95% 0.025 28)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#151515",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(73% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "tape": {
+        "role": "neutral",
+        "displayName": "Tape",
+        "canonical": "rgba(190, 184, 160, 0.72)",
+        "tonalRamp": [
+          "oklch(15% 0.01 95)",
+          "oklch(27% 0.018 95)",
+          "oklch(39% 0.025 95)",
+          "oklch(51% 0.03 95)",
+          "oklch(63% 0.033 95)",
+          "oklch(75% 0.033 95)",
+          "oklch(86% 0.022 95)",
+          "oklch(95% 0.01 95)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Section names, handwritten."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Nav, credit and notes, handwritten."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Greeting heading."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The pitch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "print-lift",
+        "value": "0 18px 40px rgba(0, 0, 0, .7)",
+        "purpose": "Physical prints only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-paper",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All transitions and the drawing reveal."
+      },
+      {
+        "name": "button-fill",
+        "value": "0.25s",
+        "purpose": "Button hover fill."
+      },
+      {
+        "name": "print-lift",
+        "value": "0.45s",
+        "purpose": "Print straighten and lift."
+      },
+      {
+        "name": "surface",
+        "value": "2.4s",
+        "purpose": "Opening drawing rises from darkness."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Sketch Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Store, contact and viewer actions.",
+      "html": "<button class=\"ds-btn\">Google Play</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; min-height: 48px; padding: .5rem 1.25rem; border: 2px solid #e8e8e6; border-radius: 255px 14px 225px 14px / 14px 225px 14px 255px; background: rgba(13,13,14,.7); color: #e8e8e6; font: 700 1.0625rem Alegreya, Georgia, serif; cursor: pointer; transition: background-color .25s cubic-bezier(.16,1,.3,1), color .25s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: #e8e8e6; color: #151515; } .ds-btn:focus-visible { outline: 2px solid #ff3b30; outline-offset: 4px; } .ds-btn:active { background: #e8e8e6; color: #151515; }"
+    },
+    {
+      "name": "Handwritten Nav",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Page anchors written on the page.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">sketches</a><a href=\"#\">us</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 2.5rem; padding: 1rem; background: #0d0d0e; } .ds-nav a { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; color: #e8e8e6; font: 400 2.5rem/1 'Reenie Beanie', cursive; text-decoration: none; } .ds-nav a:hover { color: #ff3b30; text-decoration: underline; } .ds-nav a:focus-visible { outline: 2px solid #ff3b30; outline-offset: 4px; }"
+    },
+    {
+      "name": "Taped Print",
+      "kind": "card",
+      "refersTo": "print",
+      "description": "Screenshot as a taped print with a handwritten caption.",
+      "html": "<a class=\"ds-print\" href=\"#\"><span class=\"ds-photo\"></span><span class=\"ds-cap\">turn the page</span></a>",
+      "css": ".ds-print { position: relative; display: block; width: 260px; margin: 16px; padding: 10px 10px 0; background: #e8e8e6; color: #151515; text-decoration: none; box-shadow: 0 18px 40px rgba(0,0,0,.7); transform: rotate(-1.2deg); transition: transform .45s cubic-bezier(.16,1,.3,1); } .ds-print::before { content: ''; position: absolute; top: -12px; left: calc(50% - 46px); width: 92px; height: 26px; background: rgba(190,184,160,.72); transform: rotate(-3deg); } .ds-photo { display: block; aspect-ratio: 4 / 3; background: linear-gradient(160deg, #151515, #55524f); } .ds-cap { display: block; padding: .6rem .25rem .7rem; font: 400 2rem/1 'Reenie Beanie', cursive; text-align: center; } .ds-print:hover, .ds-print:focus-visible { transform: rotate(0deg) translateY(-6px); } .ds-print:focus-visible { outline: 2px solid #ff3b30; outline-offset: 4px; }"
+    },
+    {
+      "name": "Ringed Note",
+      "kind": "custom",
+      "description": "Framed sketch with a red pen circle and a note on the page.",
+      "html": "<div class=\"ds-noted\"><div class=\"ds-noted-photo\"><svg viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\"><path d=\"M52 5C22 3 4 24 5 52c1 30 24 44 50 43 27-1 41-22 40-48C94 21 76 6 40 9\"/></svg></div><p>Examine gloomy locations</p></div>",
+      "css": ".ds-noted { width: 280px; padding: .5rem; background: #0d0d0e; color: #e8e8e6; } .ds-noted-photo { position: relative; aspect-ratio: 2 / 1; border: 10px solid #e8e8e6; background: #151515; box-shadow: 0 18px 40px rgba(0,0,0,.7); } .ds-noted svg { position: absolute; left: 24%; top: 12%; width: 22%; height: 66%; overflow: visible; fill: none; stroke: #ff3b30; stroke-width: 3; stroke-linecap: round; } .ds-noted path { vector-effect: non-scaling-stroke; } .ds-noted p { margin: 0; padding: .75rem .25rem 0; font: 400 2.5rem/1 'Reenie Beanie', cursive; transform: rotate(-2.5deg); }"
+    },
+    {
+      "name": "Pasted Page",
+      "kind": "card",
+      "refersTo": "pasted-page",
+      "description": "Closing sheet laid over the forest art.",
+      "html": "<div class=\"ds-page\"><h2>us</h2><p>Hi players and all point-and-click enthusiasts!</p></div>",
+      "css": ".ds-page { max-width: 38rem; padding: 2.5rem 1.5rem 3rem; text-align: center; background: rgba(13,13,14,.88); color: #e8e8e6; border-radius: 18px 6px 22px 4px; font: 400 1.125rem/1.6 Alegreya, Georgia, serif; } .ds-page h2 { margin: 0 0 1rem; font: 400 4rem/1 'Reenie Beanie', cursive; } .ds-page p { margin: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Artist's Sketchbook",
+    "overview": "The page is the sketchbook in which 1Heart was made. Charcoal paper, chalk marks and one blood red carry the whole surface; screenshots become prints taped to the page, and notes are written beside them by hand. The dark painted forest closes the book. The purpose is to remember the game and who made it, so the authors' names are written as prominently as the notes about the game.\n\nThe mood is handmade, quiet and uneasy. It is not gory or overly scary, and it is not clean or corporate. It refuses the trailer hero followed by a screenshot grid: prints overlap, tilt and leave uneven space, and drawings bleed off the page.",
+    "keyCharacteristics": [
+      "Charcoal ground, chalk text, blood red used as a pen mark.",
+      "White-bordered prints with tape, slight rotation and a deep drop shadow.",
+      "Reenie Beanie for handwriting, Alegreya for reading.",
+      "Hand-drawn outlines and irregular corners in place of uniform rounding.",
+      "Art fades into the page with masks and gradients, without hard frames."
+    ],
+    "rules": [
+      {
+        "name": "The Red Pen Rule",
+        "body": "Blood red is something a hand added to the page: a credit, a circle, an underline, a focus mark. It never fills a button or a section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "Anything written on the page (headings, captions, notes, nav, names) is Reenie Beanie; anything read or pressed (paragraphs, buttons, footer) is Alegreya.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Only Rule",
+        "body": "A shadow means a physical print. Buttons, text and the pasted page cast none.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the red dripping 1Heart logo and the painted forest art.",
+      "Do present screenshots as prints: chalk border, tape or a red ring, a handwritten note, a slight tilt.",
+      "Do vary print sizes and offsets so the page reads as pasted by hand.",
+      "Do fade large art into charcoal with masks or gradients.",
+      "Do keep 48px targets and the blood focus outline."
+    ],
+    "donts": [
+      "Don't make the page gory or overly scary.",
+      "Don't make it clean or corporate: no uniform card grid, no pill buttons, no header bar.",
+      "Don't add a second accent color or use blood as a large fill.",
+      "Don't set paragraphs or button labels in the handwriting font.",
+      "Don't invent reviews, ratings, download counts or press."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "ef55263096fa6dab9752123b0be61e1b9cb2c45701842b59879c065dbfc05d9e"
+  }
+}
