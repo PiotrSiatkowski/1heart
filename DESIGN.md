@@ -120,7 +120,7 @@ A thin, hurried pen hand against a literary serif. Both fonts are self-hosted in
 - **Display** (400, clamp(4rem, 8vw, 6rem), 1): section names, written in lowercase in the source ("sketches", "us").
 - **Headline** (400, 2.5rem, 1): nav, author credit and side notes. Print captions step down to 2rem, viewer captions to 2.25rem, the authors' names step up to 3rem.
 - **Title** (700, 1.75rem, 1.3, balanced): the one greeting heading.
-- **Lead** (400, 1.5rem, 1.5, max 24ch): the pitch; 1.3125rem at 860px and below.
+- **Lead** (400, 1.5rem, 1.5, max 24ch): the pitch; 1.3125rem at 1100px and below.
 - **Body** (400, 1.125rem, 1.6): reading text, inside a column of at most 38rem.
 - **Label** (700, 1.0625rem): button text.
 
@@ -135,7 +135,7 @@ Sketches sit in a 12-column grid, at most 76rem wide, with 4rem row and 2.5rem c
 
 The closing spread pastes a centred column (38rem) over the forest painting, with 7rem padding above (the top fade hides part of it) and 5rem below.
 
-At 860px and below, the spread stacks (drawing, then notes) and prints become one column with 3rem gaps.
+At 1100px and below, the dimmed drawing fills the whole hero at full width, and logo and centred copy sit over it in one column (34rem); the taped print is hidden there. At 860px and below, prints become one column with 3rem gaps.
 
 ## Elevation & Depth
 
